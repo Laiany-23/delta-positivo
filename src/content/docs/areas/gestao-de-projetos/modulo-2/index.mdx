@@ -103,4 +103,29 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
     </div>
   </section>
 
+  {/* NAVEGAÇÃO ENTRE MÓDULOS */}
+
+  <nav className="dp-module-navigation">
+
+    <a
+      href="/areas/gestao-de-projetos/modulo-1/"
+      className="dp-module-nav-link dp-module-nav-prev"
+    >
+      <span className="dp-module-nav-direction">← MÓDULO ANTERIOR</span>
+      <strong>Módulo I</strong>
+      <span>Gestão do conhecimento e continuidade dos projetos</span>
+    </a>
+
+    <a
+      href="/areas/gestao-de-projetos/"
+      className="dp-module-nav-link dp-module-nav-next"
+    >
+      <span className="dp-module-nav-direction">CONCLUIU OS MÓDULOS? →</span>
+      <strong>Gestão de Projetos</strong>
+      <span>Voltar à lista de módulos</span>
+    </a>
+
+  </nav>
+
 </div>
+
