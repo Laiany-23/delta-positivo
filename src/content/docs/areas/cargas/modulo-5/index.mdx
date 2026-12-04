@@ -7,8 +7,8 @@ description: Videoaula e material complementar sobre simulação e instrumentaç
 import VideoPlayer from '../../../../../components/VideoPlayer.astro';
 
 <div className="dp-module-page">
-  <a href="/areas/cargas/" className="dp-back-link">
-    ← Voltar para Cargas
+  <a href="/areas/cargas/estimativas-de-cargas/" className="dp-back-link">
+    ← Voltar para Estimativas de cargas
   </a>
 
   <section className="dp-module-intro">
@@ -26,7 +26,6 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
       Acompanhe a aula e conheça os recursos e procedimentos
       utilizados na simulação e instrumentação.
     </p>
-
 
     <VideoPlayer
       cover="/images/cargas/simulacao-instrumentacao.png"
@@ -82,4 +81,22 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
       </div>
     </div>
   </section>
+
+  {/* NAVEGAÇÃO ENTRE MÓDULOS */}
+
+<nav className="dp-module-navigation">
+  <a href="/areas/cargas/modulo-4/" className="dp-module-nav-link dp-module-nav-prev">
+    <span className="dp-module-nav-direction">← MÓDULO ANTERIOR</span>
+    <strong>Módulo IV</strong>
+    <span>Rajadas e diagrama V-n preliminar</span>
+  </a>
+
+  <a href="/areas/cargas/modulo-6/" className="dp-module-nav-link dp-module-nav-next">
+    <span className="dp-module-nav-direction">PRÓXIMO MÓDULO →</span>
+    <strong>Módulo VI</strong>
+    <span>Implementação de cargas em solo e em voo</span>
+  </a>
+</nav>
+
 </div>
+

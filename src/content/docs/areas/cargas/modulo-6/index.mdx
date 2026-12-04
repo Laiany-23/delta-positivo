@@ -7,8 +7,8 @@ description: Videoaula e material complementar sobre a implementação CA e CS.
 import VideoPlayer from '../../../../../components/VideoPlayer.astro';
 
 <div className="dp-module-page">
-  <a href="/areas/cargas/" className="dp-back-link">
-    ← Voltar para Cargas
+  <a href="/areas/cargas/estimativas-de-cargas/" className="dp-back-link">
+    ← Voltar para Estimativas de cargas
   </a>
 
   <section className="dp-module-intro">
@@ -71,4 +71,22 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
       </div>
     </div>
   </section>
+
+  {/* NAVEGAÇÃO ENTRE MÓDULOS */}
+
+<nav className="dp-module-navigation">
+  <a href="/areas/cargas/modulo-5/" className="dp-module-nav-link dp-module-nav-prev">
+    <span className="dp-module-nav-direction">← MÓDULO ANTERIOR</span>
+    <strong>Módulo V</strong>
+    <span>Simulação e Instrumentação</span>
+  </a>
+
+  <a href="/areas/cargas/estimativas-de-cargas/" className="dp-module-nav-link dp-module-nav-next">
+    <span className="dp-module-nav-direction">CONCLUIU OS MÓDULOS? →</span>
+    <strong>Estimativas de cargas</strong>
+    <span>Voltar à lista de módulos</span>
+  </a>
+</nav>
+
 </div>
+

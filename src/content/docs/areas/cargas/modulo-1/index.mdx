@@ -8,8 +8,8 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
 
 <div className="dp-module-page">
 
-  <a href="/areas/cargas/" className="dp-back-link">
-    ← Voltar para Cargas
+  <a href="/areas/cargas/estimativas-de-cargas/" className="dp-back-link">
+    ← Voltar para Estimativas de cargas
   </a>
 
   <section className="dp-module-intro">
@@ -32,7 +32,6 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
     <p>
       Assista à aula abaixo para acompanhar o conteúdo deste módulo.
     </p>
-
 
     <VideoPlayer
       cover="/images/cargas/fundamentos-sustentacao.png"
@@ -63,20 +62,17 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
     <div className="dp-pdf-card">
 
       <div className="dp-pdf-info">
-
         <span className="dp-pdf-icon">PDF</span>
 
         <div>
           <strong>Material de apoio — Módulo I</strong>
           <p>Documento complementar sobre fundamentos de sustentação.</p>
         </div>
-
       </div>
 
       <div className="dp-pdf-actions">
 
         <details className="dp-pdf-viewer">
-
           <summary>Visualizar material</summary>
 
           <div className="dp-pdf-frame">
@@ -85,7 +81,6 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
               title="Material complementar — Módulo I"
             ></iframe>
           </div>
-
         </details>
 
         <a
@@ -98,7 +93,6 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
         </a>
 
       </div>
-
     </div>
   </section>
 
@@ -113,6 +107,22 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
     </p>
   </section>
 
+  {/* NAVEGAÇÃO ENTRE MÓDULOS */}
+
+  <nav className="dp-module-navigation dp-module-navigation-single" aria-label="Navegação entre módulos">
+
+    <a
+      href="/areas/cargas/modulo-2/"
+      className="dp-module-nav-link dp-module-nav-next"
+    >
+      <span className="dp-module-nav-direction">PRÓXIMO MÓDULO →</span>
+      <strong>Módulo II</strong>
+      <span>Diagrama de corpo livre e fator de carga</span>
+    </a>
+
+  </nav>
+
 </div>
+
 
 

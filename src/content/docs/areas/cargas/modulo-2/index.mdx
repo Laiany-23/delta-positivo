@@ -8,9 +8,12 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
 
 <div className="dp-module-page">
 
-  <a href="/areas/cargas/" className="dp-back-link">
-    ← Voltar para Cargas
-  </a>
+<a
+  href="/areas/cargas/estimativas-de-cargas/"
+  className="dp-back-link"
+>
+  ← Voltar para Estimativas de cargas
+</a>
 
   <section className="dp-module-intro">
     <span className="dp-module-label">CARGAS</span>
@@ -32,7 +35,6 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
     <p>
       Assista à aula abaixo para acompanhar o conteúdo deste módulo.
     </p>
-
 
     <VideoPlayer
       cover="/images/cargas/dcl-fator-carga.png"
@@ -63,20 +65,17 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
     <div className="dp-pdf-card">
 
       <div className="dp-pdf-info">
-
         <span className="dp-pdf-icon">PDF</span>
 
         <div>
           <strong>Material de apoio — Módulo II</strong>
           <p>Documento complementar do módulo.</p>
         </div>
-
       </div>
 
       <div className="dp-pdf-actions">
 
         <details className="dp-pdf-viewer">
-
           <summary>Visualizar material</summary>
 
           <div className="dp-pdf-frame">
@@ -85,7 +84,6 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
               title="Material complementar — Módulo II"
             ></iframe>
           </div>
-
         </details>
 
         <a
@@ -98,7 +96,6 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
         </a>
 
       </div>
-
     </div>
   </section>
 
@@ -113,4 +110,21 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
     </p>
   </section>
 
+  {/* NAVEGAÇÃO ENTRE MÓDULOS */}
+
+<nav className="dp-module-navigation">
+  <a href="/areas/cargas/modulo-1/" className="dp-module-nav-link dp-module-nav-prev">
+    <span className="dp-module-nav-direction">← MÓDULO ANTERIOR</span>
+    <strong>Módulo I</strong>
+    <span>Fundamentos de sustentação</span>
+  </a>
+
+  <a href="/areas/cargas/modulo-3/" className="dp-module-nav-link dp-module-nav-next">
+    <span className="dp-module-nav-direction">PRÓXIMO MÓDULO →</span>
+    <strong>Módulo III</strong>
+    <span>Diagrama V-n e envelope de manobra</span>
+  </a>
+</nav>
+
 </div>
+

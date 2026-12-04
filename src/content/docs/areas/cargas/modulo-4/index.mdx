@@ -7,8 +7,8 @@ description: Videoaula e material complementar sobre rajadas e diagrama V-n prel
 import VideoPlayer from '../../../../../components/VideoPlayer.astro';
 
 <div className="dp-module-page">
-  <a href="/areas/cargas/" className="dp-back-link">
-    ← Voltar para Cargas
+  <a href="/areas/cargas/estimativas-de-cargas/" className="dp-back-link">
+    ← Voltar para Estimativas de cargas
   </a>
 
   <section className="dp-module-intro">
@@ -26,7 +26,6 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
       Acompanhe a aula e explore os conceitos apresentados sobre rajadas
       e seus efeitos no envelope de voo.
     </p>
-
 
     <VideoPlayer
       cover="/images/cargas/rajadas-diagrama-vn.png"
@@ -82,4 +81,22 @@ import VideoPlayer from '../../../../../components/VideoPlayer.astro';
       </div>
     </div>
   </section>
+
+  {/* NAVEGAÇÃO ENTRE MÓDULOS */}
+
+<nav className="dp-module-navigation">
+  <a href="/areas/cargas/modulo-3/" className="dp-module-nav-link dp-module-nav-prev">
+    <span className="dp-module-nav-direction">← MÓDULO ANTERIOR</span>
+    <strong>Módulo III</strong>
+    <span>Diagrama V-n e envelope de manobra</span>
+  </a>
+
+  <a href="/areas/cargas/modulo-5/" className="dp-module-nav-link dp-module-nav-next">
+    <span className="dp-module-nav-direction">PRÓXIMO MÓDULO →</span>
+    <strong>Módulo V</strong>
+    <span>Simulação e Instrumentação</span>
+  </a>
+</nav>
+
 </div>
+
